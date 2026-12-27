@@ -1,0 +1,15 @@
+APK ALMA
+
+A) Android Studio (güncel sürüm)
+1. Zip'i açın, Android Studio'da "Open" ile PerdeTV klasörünü seçin.
+2. Eşitleme bitince: Build > Build APK(s).
+3. APK: app/build/outputs/apk/debug/app-debug.apk
+
+B) Android Studio olmadan (GitHub)
+1. GitHub'da yeni bir depo açın, PerdeTV klasörünün İÇİNDEKİLERİ yükleyin
+   (.github klasörü gizlidir, onun da yüklendiğinden emin olun).
+2. Actions sekmesinde "APK" işinin bitmesini bekleyin.
+3. "PerdeTV-apk" dosyasını indirin.
+
+Telefona veya TV'ye kurarken "bilinmeyen kaynaklar" iznini açın.
+FFmpeg ses çözücüsü GPL-3.0 lisanslıdır; uygulamayı dağıtırsanız kaynak kodunu da paylaşmalısınız.
